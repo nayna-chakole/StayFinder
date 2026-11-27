@@ -1,0 +1,30 @@
+@import "tailwindcss";
+
+@layer base {
+  :root {
+    --brand-primary: #ff385c;
+    --brand-primary-hover: #e00b41;
+    --brand-dark: #222222;
+    --brand-muted: #717171;
+    --brand-border: #ebebeb;
+    --brand-bg: #ffffff;
+  }
+
+  body {
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+    color: var(--brand-dark);
+    background-color: var(--brand-bg);
+    margin: 0;
+    padding: 0;
+    -webkit-font-smoothing: antialiased;
+  }
+}
+
+/* Hide scrollbar for clean horizontal category browsing */
+.scrollbar-none::-webkit-scrollbar {
+  display: none;
+}
+.scrollbar-none {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}

@@ -1,0 +1,8 @@
+{
+  "name": "Remix Remix  StayFinder - Vacation Rentals \u0026 Accommodation Booking current four",
+  "description": "Production-grade, full-stack Airbnb-inspired accommodation booking platform featuring verified listings, real-time availability checks, secure reservations, host dashboard, and guest reviews.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
